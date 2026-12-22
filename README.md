@@ -22,7 +22,10 @@ learning-vault/
 ├── ai-memory/
 │   ├── notes.md
 │   └── diagram.excalidraw
-└── session-management/
+├── session-management/
+│   ├── notes.md
+│   └── diagram.excalidraw
+└── aws/
     ├── notes.md
     └── diagram.excalidraw
 ```
@@ -36,10 +39,11 @@ learning-vault/
 
 ## 📚 Topics
 
-| # | Date       | Topic                                   | Notes                                  | Diagram                                            |
-| - | ---------- | --------------------------------------- | -------------------------------------- | -------------------------------------------------- |
-| 1 | 2026-11-26 | How AI remembers users across chats     | [notes](ai-memory/notes.md)            | [diagram](ai-memory/diagram.excalidraw)            |
-| 2 | 2026-12-03 | Session management: user id vs socket id | [notes](session-management/notes.md)   | [diagram](session-management/diagram.excalidraw)   |
+| # | Date       | Topic                                    | Notes                                | Diagram                                          |
+| - | ---------- | ---------------------------------------- | ------------------------------------ | ------------------------------------------------ |
+| 1 | 2026-11-26 | How AI remembers users across chats      | [notes](ai-memory/notes.md)          | [diagram](ai-memory/diagram.excalidraw)          |
+| 2 | 2026-12-03 | Session management: user id vs socket id | [notes](session-management/notes.md) | [diagram](session-management/diagram.excalidraw) |
+| 3 | 2026-12-22 | AWS networking                           | [notes](aws/notes.md)                | [diagram](aws/diagram.excalidraw)                |
 
 ---
 
